@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mandato — Offline Budget, Task &amp; Travel App for Android</title>
+    <meta name="description" content="Simplify your daily life with Mandato — a 100% offline-first Expense Tracker, Task Manager, and Travel Expense Log built for complete privacy. PIN locked, no login required.">
+    <meta name="keywords" content="Mandato, offline expense tracker, task manager, travel expense log, budget app, privacy app, Android, Creative Dev Ideas">
+    <meta name="author" content="Creative Dev Ideas">
+    <meta name="theme-color" content="#071A4B">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mandato: Budget, Task &amp; Travel — 100% Offline &amp; Private">
+    <meta property="og:description" content="100% Offline Expense Tracker, Task Manager &amp; Travel Log. PIN Locked, No Login! Track 39 currencies with total privacy.">
+    <meta property="og:image" content="assets/images/app-icon.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mandato: Budget, Task &amp; Travel">
+    <meta name="twitter:description" content="100% Offline Expense Tracker, Task Manager &amp; Travel Log. PIN Locked, No Login!">
+    <meta name="twitter:image" content="assets/images/app-icon.png">
+
+    <link rel="icon" type="image/png" href="assets/images/app-icon.png">
+    <link rel="apple-touch-icon" href="assets/images/app-icon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Ambient Background Orbs -->
+    <div class="ambient-bg" aria-hidden="true">
+        <span class="orb orb-blue"></span>
+        <span class="orb orb-green"></span>
+        <span class="orb orb-amber"></span>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" aria-label="Mandato Home">
+                <img src="assets/images/app-icon.png" alt="Mandato App Icon" class="brand-icon" width="40" height="40">
+                <div class="brand-text">
+                    <span class="brand-name">Mandato</span>
+                    <span class="brand-sub">Budget · Task · Travel</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+                <a href="#features">Features</a>
+                <a href="#security">Privacy &amp; Security</a>
+                <a href="#screenshots">Screenshots</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Light and Dark Theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <a href="https://play.google.com/store/apps/details?id=com.creativedevideas.mandatoapp&hl=en"
+                   target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta">
+                    Get the App
+                </a>
+
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open Navigation Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="pill-badge">
+                        <span class="pulse-dot"></span>
+                        100% Offline-First · No Login · Free on Android
+                    </div>
+
+                    <h1 class="hero-title">
+                        Your All-in-One <span class="text-gradient">Budget, Task &amp; Travel</span> Hub
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Simplify your daily life with <strong>Mandato</strong> — a fast, private Expense Tracker,
+                        Task Manager, and Travel Expense Log. No account required, no cloud tracking.
+                        Your personal and financial data stays securely encrypted on your device.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="https://play.google.com/store/apps/details?id=com.creativedevideas.mandatoapp&hl=en"
+                           target="_blank" rel="noopener noreferrer" class="play-badge-btn" aria-label="Get Mandato on Google Play">
+                            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.993.61-1.335z"/>
+                                <path fill="#34A853" d="M17.262 8.53L5.08 1.508c-.555-.32-1.148-.266-1.47.306L13.793 12l3.469-3.47z"/>
+                                <path fill="#FBBC05" d="M20.388 10.335l-3.126-1.805L13.793 12l3.469 3.47 3.126-1.805c.816-.471.816-1.859 0-2.33z"/>
+                                <path fill="#EA4335" d="M3.61 22.186c.322.572.915.626 1.47.306l12.182-7.022L13.793 12 3.61 22.186z"/>
+                            </svg>
+                            <span class="play-text">
+                                <small>GET IT ON</small>
+                                <strong>Google Play</strong>
+                            </span>
+                        </a>
+
+                        <a href="#features" class="btn btn-outline">
+                            Explore Features
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <strong class="stat-value">39</strong>
+                            <span class="stat-label">Global Currencies</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong class="stat-value">100%</strong>
+                            <span class="stat-label">Offline &amp; Private</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong class="stat-value">PIN</strong>
+                            <span class="stat-label">Encrypted Lock</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong class="stat-value">0</strong>
+                            <span class="stat-label">Cloud Tracking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="hero-phone-wrap">
+                        <div class="hero-glow"></div>
+                        <img src="assets/images/screenshot-1.png" alt="Mandato All-in-One Personal Hub Dashboard" class="hero-screenshot" width="380" height="675">
+
+                        <div class="floating-chip chip-top-left">
+                            <span class="chip-dot dot-green"></span>
+                            <span>Smart Tasks &amp; Reminders</span>
+                        </div>
+                        <div class="floating-chip chip-mid-right">
+                            <span class="chip-dot dot-amber"></span>
+                            <span>39 Live Currencies</span>
+                        </div>
+                        <div class="floating-chip chip-bottom-left">
+                            <span class="chip-dot dot-blue"></span>
+                            <span>Travel &amp; Trip Logs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Features Section -->
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Everything You Need</span>
+                    <h2 class="section-title">Three Powerful Tools, One Clean App</h2>
+                    <p class="section-subtitle">
+                        Replace cluttered spreadsheets and separate apps with one cohesive personal workspace designed for speed and clarity.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <!-- Pillar 1: Expense Tracker -->
+                    <article class="feature-card card-amber reveal">
+                        <div class="feature-icon icon-amber" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                                <line x1="2" y1="10" x2="22" y2="10"></line>
+                                <circle cx="16.5" cy="14.5" r="1.5"></circle>
+                            </svg>
+                        </div>
+                        <h3>Multi-Currency Expense Tracker</h3>
+                        <p>
+                            Log income and expenses by category, view weekly, monthly, and yearly timelines,
+                            interactive cashflow charts, and track spending across <strong>39 global currencies</strong> with live exchange rates.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Weekly, monthly &amp; yearly cashflow ratios</li>
+                            <li>AED, USD, INR, EUR, GBP &amp; 34 more currencies</li>
+                            <li>Instant search by amount or category</li>
+                        </ul>
+                    </article>
+
+                    <!-- Pillar 2: Task Manager -->
+                    <article class="feature-card card-green reveal">
+                        <div class="feature-icon icon-green" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 11 12 14 22 4"></polyline>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                        </div>
+                        <h3>Smart Task &amp; Reminders</h3>
+                        <p>
+                            Organize daily to-dos with priority levels, important star flags, status filters,
+                            and timely reminder notifications so nothing slips through the cracks.
+                        </p>
+                        <ul class="feature-list">
+                            <li>High, Medium &amp; Low priority tagging</li>
+                            <li>Filter by Pending, Completed, or Cancelled</li>
+                            <li>Real-time deadline alerts &amp; productivity rate</li>
+                        </ul>
+                    </article>
+
+                    <!-- Pillar 3: Travel Log -->
+                    <article class="feature-card card-blue reveal">
+                        <div class="feature-icon icon-blue" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Complete Travel Expense Log</h3>
+                        <p>
+                            Record flights, bus trips, and routes, monitor active vs. completed trips, and track travel
+                            expenses in local currencies with automatic conversion to your home currency.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Track active &amp; completed trips by route</li>
+                            <li>Link expenses directly to each journey</li>
+                            <li>Auto-convert local spend to base currency</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- Secondary Feature Highlights -->
+                <div class="extras-grid">
+                    <div class="extra-card reveal">
+                        <div class="extra-badge">Smart Categories</div>
+                        <h4>Unified Color-Coded Labels</h4>
+                        <p>Link tasks and expenses under custom color-coded categories like Fitness, Office Work, Grocery, or Travelling Abroad.</p>
+                    </div>
+                    <div class="extra-card reveal">
+                        <div class="extra-badge">Activity Alerts</div>
+                        <h4>Real-Time Notifications</h4>
+                        <p>Stay on top of every task deadline and trip milestone with organized, searchable notification feeds.</p>
+                    </div>
+                    <div class="extra-card reveal">
+                        <div class="extra-badge">Customizable</div>
+                        <h4>Tailored to Your Style</h4>
+                        <p>Switch between Light, Dark, and System themes, customize fonts and base currency, and save private bookmarks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Privacy & Security Section -->
+        <section class="section section-alt" id="security">
+            <div class="container security-grid">
+                <div class="security-intro reveal">
+                    <span class="section-kicker">Privacy First</span>
+                    <h2 class="section-title">Built Like a Vault. Zero Cloud Tracking.</h2>
+                    <p class="section-subtitle">
+                        Most finance and productivity apps require accounts and upload your personal history to remote servers.
+                        Mandato takes the opposite approach: your data belongs strictly to you, stored locally and encrypted on your phone.
+                    </p>
+
+                    <div class="security-note">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <polyline points="9 12 11 14 15 10"></polyline>
+                        </svg>
+                        <span>Works 100% offline — optional internet is only used when you fetch live currency exchange rates.</span>
+                    </div>
+                </div>
+
+                <div class="security-cards">
+                    <div class="sec-card reveal">
+                        <div class="sec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </div>
+                        <h3>4-Digit PIN &amp; Auto Re-Lock</h3>
+                        <p>Protect your financial and personal records with a fast 4-digit PIN lock and automatic re-locking when you leave the app.</p>
+                    </div>
+
+                    <div class="sec-card reveal">
+                        <div class="sec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>On-Device Encryption</h3>
+                        <p>Every transaction, task, note, and trip stays securely encrypted right on your Android device — never shared with third parties.</p>
+                    </div>
+
+                    <div class="sec-card reveal">
+                        <div class="sec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                                <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                                <line x1="1" y1="1" x2="23" y2="23"></line>
+                            </svg>
+                        </div>
+                        <h3>Screenshot Protection</h3>
+                        <p>Built-in screenshot blocking keeps sensitive balances, notes, and private bookmarks safe from prying eyes.</p>
+                    </div>
+
+                    <div class="sec-card reveal">
+                        <div class="sec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                        </div>
+                        <h3>Encrypted Backups</h3>
+                        <p>Switching phones? Export and restore password-protected backup files anytime without ever touching a cloud account.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- App Screenshots Gallery -->
+        <section class="section" id="screenshots">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Inside Mandato</span>
+                    <h2 class="section-title">Designed for Effortless Clarity</h2>
+                    <p class="section-subtitle">
+                        Click any screen below to inspect Mandato's clean interface up close.
+                    </p>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <button type="button" class="shot-card reveal" data-index="0" data-title="All-in-One Personal Hub" data-caption="Track daily tasks, multi-currency cashflow &amp; active trips">
+                        <img src="assets/images/screenshot-1.png" alt="Mandato All-in-One Personal Hub" loading="lazy">
+                        <span class="shot-label">All-in-One Hub</span>
+                    </button>
+
+                    <button type="button" class="shot-card reveal" data-index="1" data-title="Custom Smart Categories" data-caption="Link tasks and expenses under unified color-coded labels">
+                        <img src="assets/images/screenshot-2.png" alt="Mandato Custom Smart Categories" loading="lazy">
+                        <span class="shot-label">Smart Categories</span>
+                    </button>
+
+                    <button type="button" class="shot-card reveal" data-index="2" data-title="Smart Task Management" data-caption="Organize priorities, deadlines &amp; status effortlessly">
+                        <img src="assets/images/screenshot-3.png" alt="Mandato Smart Task Management" loading="lazy">
+                        <span class="shot-label">Task Manager</span>
+                    </button>
+
+                    <button type="button" class="shot-card reveal" data-index="3" data-title="Multi-Currency Expenses" data-caption="Track cashflow &amp; savings across AED, USD, INR and more">
+                        <img src="assets/images/screenshot-4.png" alt="Mandato Multi-Currency Expenses" loading="lazy">
+                        <span class="shot-label">Multi-Currency</span>
+                    </button>
+
+                    <button type="button" class="shot-card reveal" data-index="4" data-title="Complete Travel History" data-caption="Log flights, bus trips, routes &amp; linked travel expenses">
+                        <img src="assets/images/screenshot-5.png" alt="Mandato Complete Travel History" loading="lazy">
+                        <span class="shot-label">Travel History</span>
+                    </button>
+
+                    <button type="button" class="shot-card reveal" data-index="5" data-title="Real-Time Activity Alerts" data-caption="Stay on top of every task update and trip milestone">
+                        <img src="assets/images/screenshot-6.png" alt="Mandato Real-Time Activity Alerts" loading="lazy">
+                        <span class="shot-label">Activity Alerts</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section section-alt" id="faq">
+            <div class="container faq-container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Questions &amp; Answers</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Does Mandato require an account or internet connection?</span>
+                            <span class="faq-chevron" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>No! Mandato is 100% offline-first with no sign-up, login, or cloud account required. You only need an optional internet connection if you choose to refresh live exchange rates across its 39 supported currencies.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>How do I move my data if I switch to a new phone?</span>
+                            <span class="faq-chevron" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Mandato includes built-in encrypted backup and restore. You can export a password-protected backup file from your old phone and restore it securely on your new device in seconds.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>How does multi-currency tracking work for travel and expenses?</span>
+                            <span class="faq-chevron" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>You can log daily expenses and travel spending in any of 39 global currencies (including AED, USD, INR, EUR, GBP, and more). Mandato automatically converts local travel expenses into your chosen home currency using live rates.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Is Mandato free to download on Android?</span>
+                            <span class="faq-chevron" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! Mandato is free to download and use on Android devices via the Google Play Store.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="section cta-section">
+            <div class="container">
+                <div class="cta-card reveal">
+                    <img src="assets/images/app-icon.png" alt="Mandato App Icon" class="cta-icon" width="76" height="76">
+                    <h2>Stay Organized with Total Privacy</h2>
+                    <p>
+                        Download <strong>Mandato: Budget, Task &amp; Travel</strong> today on Google Play and take complete control of your expenses, tasks, and trips — 100% offline.
+                    </p>
+                    <a href="https://play.google.com/store/apps/details?id=com.creativedevideas.mandatoapp&hl=en"
+                       target="_blank" rel="noopener noreferrer" class="play-badge-btn play-badge-lg">
+                        <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.993.61-1.335z"/>
+                            <path fill="#34A853" d="M17.262 8.53L5.08 1.508c-.555-.32-1.148-.266-1.47.306L13.793 12l3.469-3.47z"/>
+                            <path fill="#FBBC05" d="M20.388 10.335l-3.126-1.805L13.793 12l3.469 3.47 3.126-1.805c.816-.471.816-1.859 0-2.33z"/>
+                            <path fill="#EA4335" d="M3.61 22.186c.322.572.915.626 1.47.306l12.182-7.022L13.793 12 3.61 22.186z"/>
+                        </svg>
+                        <span class="play-text">
+                            <small>GET IT ON</small>
+                            <strong>Google Play</strong>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <div class="brand">
+                    <img src="assets/images/app-icon.png" alt="Mandato App Icon" class="brand-icon" width="36" height="36">
+                    <div class="brand-text">
+                        <span class="brand-name">Mandato</span>
+                        <span class="brand-sub">by Creative Dev Ideas</span>
+                    </div>
+                </div>
+                <p class="footer-desc">
+                    100% Offline Expense Tracker, Task Manager &amp; Travel Expense Log for Android.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://play.google.com/store/apps/details?id=com.creativedevideas.mandatoapp&hl=en" target="_blank" rel="noopener noreferrer">Google Play</a>
+                <a href="https://sites.google.com/view/creative-dev-ideas/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+                <a href="mailto:creativedevideas@gmail.com">Contact Support</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> Creative Dev Ideas. All rights reserved.</p>
+            <p class="footer-email">Support: <a href="mailto:creativedevideas@gmail.com">creativedevideas@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <!-- Screenshot Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot preview">
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous screenshot">&#8249;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-meta">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCaption"></p>
+            </div>
+        </div>
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next screenshot">&#8250;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
